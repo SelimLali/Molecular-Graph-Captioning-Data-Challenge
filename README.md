@@ -11,9 +11,10 @@
   - **Edges (Bonds):** 3 features (Bond type, Stereo, Conjugation).
 
 <p align="center">
-  <img src="assets/baseline_pipeline.png" width="530" alt="Baseline retrieval pipeline: a GCN graph encoder and a frozen BERT text encoder aligned with an MSE loss">
+  <img src="assets/task_problem_setting.svg" width="49%" alt="Task and problem setting: goal, challenge, metrics and input data of molecular graph captioning">
+  <img src="assets/baseline_pipeline.png" width="49%" alt="Baseline retrieval pipeline: a GCN graph encoder and a frozen BERT text encoder aligned with an MSE loss">
 </p>
-<p align="center"><em>Baseline Pipeline (Retrieval)</em></p>
+<p align="center"><em>Left: Task &amp; Problem Setting. Right: Baseline Pipeline (Retrieval).</em></p>
 
 This repository contains my work for the **ALTEGRAD 2025–26 Kaggle data challenge**, *Molecular Graph Captioning*.
 The goal is to learn models that take a **molecular graph** (atoms + bonds) as input and produce a **natural-language
