@@ -1,6 +1,20 @@
 
 # Molecular Graph Captioning – Data Challenge (ALTEGRAD 2025–26)
 
+## Task & Problem Setting
+
+- **Goal:** Translate molecular graphs into natural language descriptions (structural properties, functional groups).
+- **Challenge:** A multi-modal task requiring alignment between Graph Representation Learning and NLP.
+- **Metrics:** BLEU-4 (n-gram precision) + BERTScore (semantic similarity).
+- **Input Data:**
+  - **Nodes (Atoms):** 9 features (Atomic number, Chirality, Charge...).
+  - **Edges (Bonds):** 3 features (Bond type, Stereo, Conjugation).
+
+<p align="center">
+  <img src="assets/baseline_pipeline.png" width="530" alt="Baseline retrieval pipeline: a GCN graph encoder and a frozen BERT text encoder aligned with an MSE loss">
+</p>
+<p align="center"><em>Baseline Pipeline (Retrieval)</em></p>
+
 This repository contains my work for the **ALTEGRAD 2025–26 Kaggle data challenge**, *Molecular Graph Captioning*.
 The goal is to learn models that take a **molecular graph** (atoms + bonds) as input and produce a **natural-language
 description** of the molecule.
